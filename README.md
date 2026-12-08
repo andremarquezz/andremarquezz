@@ -44,10 +44,6 @@ Minha experiência em qualidade de software complementa minha atuação no desen
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" />
 </p>
 
-**Arquitetura e engenharia de software**
-
-APIs REST · Microsserviços · Mensageria · Processamento assíncrono · SOLID · Clean Code · POO
-
 **Bancos de dados**
 
 <p>
@@ -83,3 +79,7 @@ APIs REST · Microsserviços · Mensageria · Processamento assíncrono · SOLID
   <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&amp;logo=jira&amp;logoColor=white" />
   <img alt="Xray" src="https://img.shields.io/badge/Xray-344563?style=for-the-badge" />
 </p>
+
+**Arquitetura e engenharia de software**
+
+APIs REST · Microsserviços · Mensageria · Processamento assíncrono · SOLID · Clean Code · POO
