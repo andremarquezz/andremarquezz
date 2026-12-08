@@ -44,11 +44,8 @@ Em aprofundamento: Arquitetura Hexagonal e Clean Architecture.
 | :--- | :--- | :--- |
 | **Nossa Agenda** | SaaS de gestão de agendamentos, CRM, cobranças e controle financeiro, com aplicações web, API e mobile independentes. | NestJS, Fastify, Next.js, React Native, PostgreSQL, Drizzle |
 | **HB Bilheteria** | Plataforma de venda de ingressos com pedidos, pagamentos, webhooks, idempotência e controle de acesso. | Next.js, TypeScript, PostgreSQL, Redis, Mercado Pago |
-| **Resolve Finanças** | Aplicação de gestão financeira pessoal com API documentada e separação entre frontend e backend. | NestJS, TypeScript, Vue.js, PostgreSQL, Docker |
-| **[FakerBankBR](https://github.com/andremarquezz/fakerBankBR)** | Biblioteca pública para geração de dados bancários sintéticos e dígitos verificadores para desenvolvimento e testes. | JavaScript, Node.js, npm |
-| **Booking Digital** | Plataforma reutilizável para criação de páginas de booking e EPK, com automação de processos e validações. | Next.js, TypeScript, automação de processos |
 
-Os projetos comerciais possuem código-fonte privado. O FakerBankBR está disponível publicamente.
+Ambos os projetos possuem código-fonte privado.
 
 ---
 
