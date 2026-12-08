@@ -1,10 +1,13 @@
 <h1 align="center">André Marquez</h1>
+
 <p align="center"><strong>Backend Developer · C# &amp; .NET · Software Engineering</strong></p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/andremarqquez/">LinkedIn</a> ·
-  <a href="mailto:andre.marqquez@gmail.com">E-mail</a> ·
-  <a href="https://www.instagram.com/andremarqquez/">Instagram</a>
+  <a href="https://www.linkedin.com/in/andremarqquez/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" /></a>
+  <a href="https://www.instagram.com/andremarqquez/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" /></a>
 </p>
+
+[![wakatime](https://wakatime.com/badge/user/4c647f33-e61f-42d0-87bf-d92b6912a031.svg)](https://wakatime.com/@4c647f33-e61f-42d0-87bf-d92b6912a031)
 
 ## Sobre mim
 
@@ -12,41 +15,71 @@ Desenvolvedor Backend .NET com 3 anos de experiência em tecnologia, entre desen
 
 Atualmente, integro o squad de Comissionamento do Banco BMG, pela Raro Labs, trabalhando com C#, .NET, APIs REST, microsserviços, mensageria e integração entre sistemas.
 
-Minha experiência em qualidade de software contribui para o desenvolvimento de soluções confiáveis, testáveis e de fácil manutenção. Estou concluindo Engenharia de Computação e aprofundando meus conhecimentos em arquitetura de software.
+Minha experiência em qualidade de software complementa minha atuação no desenvolvimento de soluções confiáveis, testáveis e de fácil manutenção.
 
 ## Stack técnica
 
 **Backend**
 
-![C#, .NET, ASP.NET Core, REST APIs, Node.js, NestJS, TypeScript e JavaScript](assets/stack-backend.svg)
+<p>
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" />
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" />
+  <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" />
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&amp;logo=nestjs&amp;logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" />
+  <img alt="Spring" src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&amp;logo=spring&amp;logoColor=white" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white" />
+</p>
+
+**Frontend e mobile**
+
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" />
+  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" />
+</p>
 
 **Arquitetura e engenharia de software**
 
-Microsserviços · Mensageria · Processamento assíncrono · SOLID · Clean Code · POO
+APIs REST · Microsserviços · Mensageria · Processamento assíncrono · SOLID · Clean Code · POO
 
-Em aprofundamento: Arquitetura Hexagonal e Clean Architecture.
+**Bancos de dados**
 
-**Dados, infraestrutura e DevOps**
+<p>
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" />
+  <img alt="Oracle" src="https://img.shields.io/badge/Oracle-C52222?style=for-the-badge" />
+  <img alt="Sybase" src="https://img.shields.io/badge/Sybase-205D89?style=for-the-badge" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" />
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" />
+</p>
 
-![PostgreSQL, Oracle, Sybase, SQL, Docker, Azure DevOps, Git, Kibana, CI/CD e Redis](assets/stack-data-devops.svg)
+**DevOps e observabilidade**
+
+<p>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" />
+  <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge" />
+  <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+  <img alt="Kibana" src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&amp;logo=kibana&amp;logoColor=white" />
+</p>
 
 **Testes e qualidade de software**
 
-![Cypress, Robot Framework, k6, Postman, Bruno, Jira e Xray](assets/stack-quality.svg)
-
-**Tecnologias complementares**
-
-![Next.js, React Native, Java, Go, MongoDB, MySQL, SQL Server e Spring](assets/stack-additional.svg)
-
-## Projetos selecionados
-
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| **Nossa Agenda** | SaaS de gestão de agendamentos, CRM, cobranças e controle financeiro, com aplicações web, API e mobile independentes. | NestJS, Fastify, Next.js, React Native, PostgreSQL, Drizzle |
-| **HB Bilheteria** | Plataforma de venda de ingressos com pedidos, pagamentos, webhooks, idempotência e controle de acesso. | Next.js, TypeScript, PostgreSQL, Redis, Mercado Pago |
-
-Ambos os projetos possuem código-fonte privado.
-
----
-
-[WakaTime — atividade de desenvolvimento](https://wakatime.com/@4c647f33-e61f-42d0-87bf-d92b6912a031)
+<p>
+  <img alt="Cypress" src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&amp;logo=cypress&amp;logoColor=white" />
+  <img alt="Robot Framework" src="https://img.shields.io/badge/Robot%20Framework-000000?style=for-the-badge&amp;logo=robotframework&amp;logoColor=white" />
+  <img alt="k6" src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&amp;logo=k6&amp;logoColor=white" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" />
+  <img alt="Bruno" src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&amp;logo=bruno&amp;logoColor=black" />
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&amp;logo=jira&amp;logoColor=white" />
+  <img alt="Xray" src="https://img.shields.io/badge/Xray-344563?style=for-the-badge" />
+</p>
